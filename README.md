@@ -4,13 +4,15 @@ A mobile-friendly web app to help students and working members of a dispersed co
 
 ## Project status
 
-**Milestone 2 — Django foundation.** The project skeleton and first homepage are in place. Member accounts and community features are still to come; we will add them in small, reviewable steps before the 5–10 friend beta.
+**Milestone 3 — Account and profile foundation.** Email-based accounts and optional member profiles are in the database. The homepage is in place; sign-in screens, invitations, profile editing, and member features will follow in separate steps before the 5–10 friend beta.
 
 ## Product decisions
 
 See [docs/PRODUCT_BLUEPRINT.md](docs/PRODUCT_BLUEPRINT.md) for the V1 scope, privacy principles, and proposed technology choices.
 
 See [docs/DEVELOPMENT_SETUP.md](docs/DEVELOPMENT_SETUP.md) for the Windows development setup.
+
+See [docs/ACCOUNT_PROFILE_DESIGN.md](docs/ACCOUNT_PROFILE_DESIGN.md) for the account and privacy decisions.
 
 ## Development plan
 

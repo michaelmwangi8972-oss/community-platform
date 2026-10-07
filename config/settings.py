@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'accounts.apps.AccountsConfig',
     'core.apps.CoreConfig',
 ]
 
@@ -55,6 +56,10 @@ MIDDLEWARE = [
 ]
 
 ROOT_URLCONF = 'config.urls'
+
+# Set before the first database migration. Member profiles will point to this
+# account model, so the project can keep identity and community details separate.
+AUTH_USER_MODEL = 'accounts.User'
 
 TEMPLATES = [
     {
