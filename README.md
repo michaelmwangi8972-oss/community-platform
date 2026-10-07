@@ -4,7 +4,7 @@ A mobile-friendly web app to help students and working members of a dispersed co
 
 ## Project status
 
-**Milestone 1 complete — Product blueprint.** The next step is creating the Django project skeleton, then adding features in small, reviewable milestones and testing with 5–10 invited friends.
+**Milestone 2 — Django foundation.** The project skeleton and first homepage are in place. Member accounts and community features are still to come; we will add them in small, reviewable steps before the 5–10 friend beta.
 
 ## Product decisions
 

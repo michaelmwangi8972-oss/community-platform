@@ -1,0 +1,90 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A private community space for students and working professionals to connect and share opportunities.">
+    <title>Community Hub</title>
+    <link rel="stylesheet" href="{% static 'core/site.css' %}">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="{% url 'core:home' %}" aria-label="Community Hub home">
+            <span class="brand-mark" aria-hidden="true">C</span>
+            <span>Community Hub</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#community">What’s here</a>
+            <a href="#coming-soon">Coming soon</a>
+        </nav>
+        <span class="access-label">Invite-only beta planned</span>
+    </header>
+
+    <main>
+        <section class="hero" id="community">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> A community that moves forward together</p>
+                <h1>Your people.<br><span>Your next opportunity.</span></h1>
+                <p class="hero-description">
+                    A shared space for students and working professionals to connect,
+                    find useful opportunities, and stay in the loop.
+                </p>
+                <a class="button" href="#coming-soon">See what we’re building <span aria-hidden="true">↓</span></a>
+                <p class="invite-note">Member accounts and invitations are part of the first release.</p>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+                <div class="center-mark">Together<br><span>we grow</span></div>
+                <div class="orbit-dot dot-one">✦</div>
+                <div class="orbit-dot dot-two">↗</div>
+                <div class="orbit-dot dot-three">+</div>
+            </div>
+        </section>
+
+        <section class="features" id="coming-soon" aria-labelledby="features-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A strong start</p>
+                    <h2 id="features-title">Made for the whole community</h2>
+                </div>
+                <p>We’re building the essentials first, then we’ll shape what comes next with feedback from our first members.</p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <span class="feature-icon icon-people" aria-hidden="true">◎</span>
+                    <p class="card-kicker">Find your people</p>
+                    <h3>Member directory</h3>
+                    <p>Discover students and professionals by field, skills, and broad location.</p>
+                    <span class="status">Planned for first release</span>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon icon-opportunities" aria-hidden="true">↗</span>
+                    <p class="card-kicker">Take your next step</p>
+                    <h3>Opportunities</h3>
+                    <p>Keep jobs, internships, attachments, scholarships, and training in one place.</p>
+                    <span class="status">Planned for first release</span>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon icon-events" aria-hidden="true">✳</span>
+                    <p class="card-kicker">Stay connected</p>
+                    <h3>News &amp; events</h3>
+                    <p>See community announcements and know what’s happening next.</p>
+                    <span class="status">Planned for first release</span>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="{% url 'core:home' %}">
+            <span class="brand-mark" aria-hidden="true">C</span>
+            <span>Community Hub</span>
+        </a>
+        <p>Built for connection, opportunity, and shared growth.</p>
+        <span class="footer-note">Access controls are in progress</span>
+    </footer>
+</body>
+</html>
