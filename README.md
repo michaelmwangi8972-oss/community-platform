@@ -4,11 +4,13 @@ A mobile-friendly web app to help students and working members of a dispersed co
 
 ## Project status
 
-**Milestone 1 — Product blueprint and development setup.** No application code has been added yet. We are starting with a small, useful foundation and will expand it based on feedback from 5–10 invited friends.
+**Milestone 1 complete — Product blueprint.** The next step is creating the Django project skeleton, then adding features in small, reviewable milestones and testing with 5–10 invited friends.
 
 ## Product decisions
 
 See [docs/PRODUCT_BLUEPRINT.md](docs/PRODUCT_BLUEPRINT.md) for the V1 scope, privacy principles, and proposed technology choices.
+
+See [docs/DEVELOPMENT_SETUP.md](docs/DEVELOPMENT_SETUP.md) for the Windows development setup.
 
 ## Development plan
 
